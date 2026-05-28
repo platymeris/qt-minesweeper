@@ -1,0 +1,8 @@
+build/
+cmake-build-*/
+.idea/
+.DS_Store
+*.user
+*.o
+*.app/
+*.dSYM/
